@@ -1,0 +1,56 @@
+{
+  "evaluation_type": "RECOVERED_CANDIDATE_EVALUATION",
+  "bohb_retuning_performed": false,
+  "bohb_incumbent_verified": false,
+  "configuration_source": "reports/bohb_recovered_candidate_config.json",
+  "configuration_status": "RECOVERED_CANDIDATE_NOT_VERIFIED_INCUMBENT",
+  "recovered_configuration": {
+    "depth": 8,
+    "dropout_rate": 0.4232078395739002,
+    "iterations": 277,
+    "learning_rate": 0.0005520984318377108,
+    "lr_catboost": 0.1958894880429056,
+    "weight_decay": 5.24403219925522e-06
+  },
+  "fixed_neural_head_epochs": 3,
+  "feature_layer": "fusion_concat_3200",
+  "feature_dimension": 3200,
+  "embedding_dimension": 128,
+  "input_resolution": "64x64",
+  "class_mapping": {
+    "colon_aca": 0,
+    "colon_n": 1,
+    "lung_aca": 2,
+    "lung_n": 3,
+    "lung_scc": 4
+  },
+  "split_counts": {
+    "train": 17510,
+    "validation": 3747,
+    "test": 3743
+  },
+  "test_metrics": {
+    "softmax": {
+      "accuracy": 0.9839700774779588,
+      "macro_precision": 0.9839556614831432,
+      "macro_recall": 0.9838921483904928,
+      "macro_f1": 0.9839014833410167,
+      "weighted_f1": 0.9839663271906504
+    },
+    "catboost": {
+      "accuracy": 0.9877103927331018,
+      "macro_precision": 0.9876777186194581,
+      "macro_recall": 0.9876774845149636,
+      "macro_f1": 0.9876735637949958,
+      "weighted_f1": 0.98771854294658
+    }
+  },
+  "created_utc": "2026-12-31T23:51:11.797555+00:00",
+  "limitations": [
+    "Recovered configuration is not a verified BOHB incumbent.",
+    "Original BOHB optimization budget was not recovered.",
+    "Neural head was trained for a fixed three epochs.",
+    "Backbone weights were reused; backbones were not retrained.",
+    "This is not an exact reproduction of the original BOHB run."
+  ]
+}
