@@ -10,10 +10,6 @@
 - Exact duplicate verification
 - Partition overlap report
 
-## R1-3 — Feature Scaling
-- Feature scaling ablation CSV
-- Raw, Z-score, Min-Max and L2 results
-
 ## R1-4 — Resolution Experiments
 - 64x64 prediction CSV
 - 128x128 prediction CSV
