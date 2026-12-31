@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-12-29T02:30:47.139513+00:00",
+  "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "tensorflow_version": "2.22.0",
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3",
+  "catboost_version": "1.2.10",
+  "gpu_available": true,
+  "gpu_devices": [
+    "/physical_device:GPU:0"
+  ],
+  "cpu_count": 8,
+  "seed": 42,
+  "batch_size": 8,
+  "epochs": 3,
+  "system_ram_bytes": 54750392320
+}

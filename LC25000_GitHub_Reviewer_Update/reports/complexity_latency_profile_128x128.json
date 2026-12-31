@@ -1,0 +1,20 @@
+{
+  "warmup_iterations": 20,
+  "measured_iterations": 100,
+  "batch_size": 8,
+  "mean_ms_per_batch": 2087.238636079892,
+  "median_ms_per_batch": 2062.293718001456,
+  "p95_ms_per_batch": 2247.450953652151,
+  "mean_ms_per_image_amortized": 260.9048295099865,
+  "scope": "CNN forward pass only; excludes image decoding and CatBoost",
+  "parameters": 137786853,
+  "resolution": "128x128",
+  "flops": {
+    "value": null,
+    "unit": "FLOPs",
+    "method": "unavailable; install keras-flops and rerun",
+    "reason": "No module named 'keras_flops'"
+  },
+  "gpu_memory_current_bytes": 2467104256,
+  "gpu_memory_peak_bytes": 3685203456
+}

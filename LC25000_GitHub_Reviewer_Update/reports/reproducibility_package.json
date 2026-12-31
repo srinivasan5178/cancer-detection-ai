@@ -1,0 +1,145 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-12-29T02:30:47.139513+00:00",
+    "python_version": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "tensorflow_version": "2.22.0",
+    "numpy_version": "2.4.6",
+    "pandas_version": "2.2.3",
+    "catboost_version": "1.2.10",
+    "gpu_available": true,
+    "gpu_devices": [
+      "/physical_device:GPU:0"
+    ],
+    "cpu_count": 8,
+    "seed": 42,
+    "batch_size": 8,
+    "epochs": 3,
+    "system_ram_bytes": 54750392320
+  },
+  "summary": {
+    "dataset": "/content/Project_Final_5000",
+    "class_names": [
+      "colon_aca",
+      "colon_n",
+      "lung_aca",
+      "lung_n",
+      "lung_scc"
+    ],
+    "group_split": {
+      "manifest_path": "/content/drive/MyDrive/Reviewer_Response_Backup/hash_grouped_split_v1/hash_grouped_split_manifest.csv",
+      "manifest_rows": 25000,
+      "partition_image_counts": {
+        "train": 17510,
+        "val": 3747,
+        "test": 3743
+      },
+      "partition_unique_sha256_groups": {
+        "train": 16603,
+        "val": 3559,
+        "test": 3558
+      },
+      "cross_partition_sha256_group_overlaps": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "sha256_recomputed_and_verified": true,
+      "patient_level_independence_established": false,
+      "split_generated_by_this_script": false
+    },
+    "resolution_results": [
+      {
+        "resolution": "64x64",
+        "train_images": 17510,
+        "validation_images": 3747,
+        "test_images": 3743,
+        "train_exact_duplicate_clusters": 16603,
+        "validation_exact_duplicate_clusters": 3559,
+        "test_exact_duplicate_clusters": 3558,
+        "fusion_concat_dimension": 3200,
+        "fusion_embedding_dimension": 128,
+        "total_parameters": 137786853,
+        "catboost_test_accuracy": 0.9834357467272241,
+        "catboost_test_macro_f1": 0.9833624120670204,
+        "softmax_test_accuracy": 0.9722148009617954,
+        "softmax_test_macro_f1": 0.9720597912677883,
+        "flops_profile": {
+          "value": null,
+          "unit": "FLOPs",
+          "method": "unavailable; install keras-flops and rerun",
+          "reason": "No module named 'keras_flops'"
+        }
+      },
+      {
+        "resolution": "128x128",
+        "train_images": 17510,
+        "validation_images": 3747,
+        "test_images": 3743,
+        "train_exact_duplicate_clusters": 16603,
+        "validation_exact_duplicate_clusters": 3559,
+        "test_exact_duplicate_clusters": 3558,
+        "fusion_concat_dimension": 3200,
+        "fusion_embedding_dimension": 128,
+        "total_parameters": 137786853,
+        "catboost_test_accuracy": 0.9917178733636121,
+        "catboost_test_macro_f1": 0.9916770325016275,
+        "softmax_test_accuracy": 0.9845044082286936,
+        "softmax_test_macro_f1": 0.984444463114188,
+        "flops_profile": {
+          "value": null,
+          "unit": "FLOPs",
+          "method": "unavailable; install keras-flops and rerun",
+          "reason": "No module named 'keras_flops'"
+        }
+      },
+      {
+        "resolution": "224x224",
+        "train_images": 17510,
+        "validation_images": 3747,
+        "test_images": 3743,
+        "train_exact_duplicate_clusters": 16603,
+        "validation_exact_duplicate_clusters": 3559,
+        "test_exact_duplicate_clusters": 3558,
+        "fusion_concat_dimension": 3200,
+        "fusion_embedding_dimension": 128,
+        "total_parameters": 137786853,
+        "catboost_test_accuracy": 0.9967940154955918,
+        "catboost_test_macro_f1": 0.9967768090068176,
+        "softmax_test_accuracy": 0.9930537002404488,
+        "softmax_test_macro_f1": 0.9930167929980754,
+        "flops_profile": {
+          "value": null,
+          "unit": "FLOPs",
+          "method": "unavailable; install keras-flops and rerun",
+          "reason": "No module named 'keras_flops'"
+        }
+      }
+    ],
+    "scaling_ablation_file": "feature_scaling_ablation.csv",
+    "primary_test_prediction_files": [
+      "test_predictions_64x64.csv",
+      "test_predictions_128x128.csv",
+      "test_predictions_224x224.csv"
+    ],
+    "bootstrap_files": [
+      "paired_group_bootstrap_64x64.json",
+      "paired_group_bootstrap_128x128.json",
+      "paired_group_bootstrap_224x224.json"
+    ],
+    "bootstrap_unit": "exact SHA-256 duplicate cluster; not patient group",
+    "optimizer": "Grey Wolf Optimizer implemented with position updates; validation-set tuning",
+    "bohb": "NOT RUN / no BOHB claim made",
+    "important_scope": "All reported empirical metrics are derived from actual dataset/model execution.",
+    "grouping_method": "sha256_exact_duplicate_clusters",
+    "patient_level_independence_established": false,
+    "active_resolution_phase": "64x64_128x128_224x224",
+    "leakage_claim_limit": "Only exact byte-identical duplicate clusters are kept within one partition. No patient-level metadata or augmentation lineage was supplied; do not claim patient-level leakage-free validation.",
+    "remaining_manual_items": [
+      "Obtain patient/source-parent metadata if patient-level independence is required.",
+      "Confirm funding and author contributions.",
+      "Reconcile manuscript title, abstract, tables, figures and Appendix B.",
+      "Do not claim five-fold CNN feature-extraction CV; this script uses a group-isolated validation tuning split."
+    ]
+  }
+}

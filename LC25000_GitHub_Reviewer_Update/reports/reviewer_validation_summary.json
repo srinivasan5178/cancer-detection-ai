@@ -1,0 +1,13 @@
+{
+  "phase": "64x64_128x128_224x224",
+  "generated_at_utc": "2026-12-29T06:03:59.307053+00:00",
+  "status_counts": {
+    "PARTIALLY ADDRESSED": 12,
+    "MANUAL REVIEW REQUIRED": 3,
+    "ADDRESSED": 2,
+    "UNRESOLVED": 1
+  },
+  "reviewer_comments_assessed": 18,
+  "important_limit": "Automatic code validation checks generated artifacts only. It does not certify reviewer acceptance or patient-level independence.",
+  "report_file": "reviewer_corrections_validation.csv"
+}
