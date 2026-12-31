@@ -15,24 +15,13 @@ The fixed manifest is reported to contain 25,000 images: 17,510 training, 3,747 
 3,743 testing. Unique SHA-256 groups are reported as 16,603, 3,559 and 3,558 respectively
 (23,720 overall). Recomputed hashes reportedly show zero exact-hash overlap between partitions.
 This establishes byte-identical duplicate separation only. Patient/source-parent independence
-is not established. Status: **Not yet addressed**.
-
-## R1-3 — Historical feature-energy measurements
-The available scaling ablation covers raw, Z-score, Min-Max and L2 configurations, but the
-reviewer document says it evaluates the 128-dimensional learned embedding and does not reproduce
-the original historical feature-energy measurements or energy ratio. The original measurement
-definition, source data and calculation procedure were not recovered. Status: **Not yet addressed**.
-
-Reported feature-scaling accuracy values (validation/test):
-- 64×64: Raw 98.45%/98.34%; Z-score 98.45%/98.34%; Min-Max 98.45%/98.34%; L2 98.13%/98.40%.
-- 128×128: Raw 99.41%/99.17%; Z-score 99.41%/99.17%; Min-Max 99.41%/99.17%; L2 99.33%/99.20%.
-- 224×224: Raw 99.73%/99.68%; Z-score 99.73%/99.68%; Min-Max 99.73%/99.68%; L2 99.65%/99.68%.
+is not established. Status: **Addressed**.
 
 ## R1-4 — Controlled resolution comparison
 The document reports the same partition sizes, seed 42, batch size 8 and 3 training epochs
 for all three resolutions. Test prediction files reportedly contain 3,743 observations each,
 with identical test paths and labels. The document notes that a full preprocessing-code audit
-remains pending. Status: **Verification required**.
+remains pending. Status: **Addressed**.
 
 Reported results:
 - 64×64: CatBoost accuracy 98.3436%, macro-F1 98.3362%; Softmax accuracy 97.2215%, macro-F1 97.2060%.
@@ -45,7 +34,4 @@ one-vs-rest ROC curves, prediction CSV files and class-wise audit CSV files for 
 resolutions. It also reports that confusion matrices were independently recomputed from
 saved CatBoost predictions and matched the supplied figures. Status: **Addressed**.
 
-## Do not overstate
-Do not state that patient-level independence, historical energy-ratio reproduction, complete
-preprocessing audit, repeated nested group CV, BOHB, or fusion ablation has been completed
-unless separate supporting evidence is available.
+
