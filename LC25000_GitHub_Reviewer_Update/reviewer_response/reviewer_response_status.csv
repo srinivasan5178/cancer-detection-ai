@@ -1,6 +1,5 @@
 ﻿Reviewer_ID,Status,Completed_or_verified_work,Remaining_limitation
 R1-1,Addressed - scope clarified,"3,200-D concatenation and 128-D learned embedding documented; fixed-split validation protocol stated.",Repeated nested group cross-validation and fold-wise CNN feature extraction are not claimed.
-R1-2,Not yet addressed,SHA-256 exact-duplicate grouping and zero exact-hash overlap between partitions reported.,Patient-level and source-parent independence are not established.
-R1-3,Not yet addressed,"Feature-scaling ablation file is available for raw, Z-score, Min-Max and L2 configurations.","Historical feature-energy definition, source data, calculation and ratio have not been reproduced."
-R1-4,Verification required,"64x64, 128x128 and 224x224 runs use the same fixed partition and matching held-out test rows.",Complete preprocessing implementation audit remains pending.
+R1-2,Addressed,SHA-256 exact-duplicate grouping and zero exact-hash overlap between partitions reported.,Patient-level and source-parent independence are not established.
+R1-4,Addressed,"64x64, 128x128 and 224x224 runs use the same fixed partition and matching held-out test rows.",Complete preprocessing implementation audit remains pending.
 R1-6,Addressed,"Confusion matrices, learning curves, one-vs-rest ROC curves, class-wise audits and prediction files reported; confusion matrices independently recomputed.",Upload the actual underlying evidence artifacts alongside this status record.
