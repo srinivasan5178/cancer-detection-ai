@@ -31,6 +31,12 @@ The package focuses on technical and empirical reviewer concerns:
 | `source_code/` | Verified source code and notebooks corresponding to the reported methods. |
 | `source_documents/` | Manuscript extracts, protocol documents and supporting technical references. |
 
+## Latest evidence index
+
+See [Recovered-Candidate Evaluation Evidence Index](evidence_index/RECOVERED_CANDIDATE_EVIDENCE_INDEX.md) for the 64×64 recovered-candidate evaluation, independently recalculated test metrics, class-wise results, prediction-alignment checks, duplicate audit and provenance limitations.
+
+**Important:** The recovered hyperparameter configuration is not a verified BOHB incumbent. The associated results must not be presented as an exact reproduction of the original BOHB run.
+
 ## Methodology-to-implementation verification
 
 The following items must be verified against executable source code and associated run artifacts before being described as fully implemented.
