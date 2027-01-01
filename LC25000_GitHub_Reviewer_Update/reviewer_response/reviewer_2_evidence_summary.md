@@ -163,22 +163,6 @@ The GitHub evidence package does not contain a complete verified cross-check of 
 
 **Remaining action:** Complete a manuscript-wide numerical and protocol consistency audit. Do not alter or infer funding information as part of this technical correction.
 
-## Overall status
-
-| Reviewer comment | Status |
-|---|---|
-| R2-1 | Partially addressed |
-| R2-2 | Partially addressed |
-| R2-3 | Partially addressed |
-| R2-4 | Unresolved |
-| R2-5 | Partially addressed |
-| R2-6 | Manuscript revision required |
-| R2-7 | Partially addressed |
-| R2-8 | Partially addressed |
-| R2-9 | Partially addressed |
-| R2-10 | Partially addressed |
-| R2-11 | Unresolved |
-| R2-12 | Manual manuscript consistency check |
 
 ## Final verification note
 
