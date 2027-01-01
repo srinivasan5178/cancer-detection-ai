@@ -153,15 +153,15 @@ The current evidence index documents the 3,200-dimensional fusion representation
 
 **Remaining action:** Measure and report parameter count, model/checkpoint size, peak inference memory, feature extraction latency for each backbone and both backbones together, downstream classifier inference latency, hardware, batch size, warm-up and timing methodology. Report repeated measurements and their summary statistics.
 
-## R2-12 — Funding and manuscript consistency
+## R2-12 — Manuscript numerical and protocol consistency
 
-**Status: Manual manuscript verification required.**
+**Status: Manual manuscript verification required — funding excluded from this review scope.**
 
-The GitHub evidence package does not establish the correct grant number or whether funding was received. The manuscript placeholder “Grant Number: TBD” cannot be resolved from the reviewed repository evidence. The repository also does not contain a complete verified cross-check of abstract, tables, figures and supplementary material.
+The GitHub evidence package does not contain a complete verified cross-check of the abstract, main text, tables, figures and supplementary material.
 
-**Response:** The funding placeholder must be replaced only with a confirmed grant number or removed if no grant number applies. Performance values and evaluation protocols must be reconciled across the abstract, main text, tables, figures and supplementary material.
+**Response:** We will reconcile reported performance values and evaluation protocols across the abstract, main text, tables, figures and supplementary material. Funding statements and grant-number details are outside the scope of this technical Reviewer 2 correction checklist and are intentionally excluded.
 
-**Remaining action:** Confirm funding details with the authors and complete a manuscript-wide numerical/protocol consistency audit.
+**Remaining action:** Complete a manuscript-wide numerical and protocol consistency audit. Do not alter or infer funding information as part of this technical correction.
 
 ## Overall status
 
@@ -178,7 +178,7 @@ The GitHub evidence package does not establish the correct grant number or wheth
 | R2-9 | Partially addressed |
 | R2-10 | Partially addressed |
 | R2-11 | Unresolved |
-| R2-12 | Manual manuscript verification required |
+| R2-12 | Manual manuscript consistency check |
 
 ## Final verification note
 
